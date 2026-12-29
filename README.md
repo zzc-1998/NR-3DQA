@@ -45,4 +45,4 @@ If you find our work useful, please cite our work as:
   pages={1-1},
   doi={10.1109/TCSVT.2022.3186894}}
 ```
-If you have further questions, please email us through **zzc1998@sjtu.edu.cn**.
+If you have further questions, please email us through **orangendazhang@gmail.com**.
